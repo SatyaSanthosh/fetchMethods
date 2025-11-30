@@ -1,0 +1,20 @@
+{
+  "Students": [
+    {
+      "id": "1",
+      "name": "Satya"
+    },
+    {
+      "id": "2",
+      "name": "Santhosh"
+    },
+    {
+      "id": "3",
+      "name": "Cristiano Ronaldo"
+    },
+    {
+      "id": "4",
+      "name": "David Warner"
+    }
+  ]
+}
